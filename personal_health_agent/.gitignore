@@ -1,0 +1,12 @@
+__pycache__/
+frontend/node_modules/
+.ipynb_checkpoints/
+.DS_Store
+*.egg-info/
+*.egg
+dist/
+build/
+.vscode/
+
+# User study defaults (contains API keys - do not commit)
+config/user_study_defaults.json
